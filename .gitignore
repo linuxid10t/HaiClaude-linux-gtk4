@@ -1,0 +1,17 @@
+# Build directory
+build/
+
+# IDE/Editor
+.vscode/
+.idea/
+.cache/
+*.swp
+*.swo
+*~
+
+# Claude Code
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
